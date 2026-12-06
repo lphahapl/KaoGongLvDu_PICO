@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a715ad30f6c44e89d5d84da34a47f0a, type: 3}
+  m_Name: 首章术式教学
+  m_EditorClassIdentifier: NarutoVR.Game.Runtime::NarutoVR.SealCombat.Rpg.TeachingCatalog
+  entries:
+  - entryId: fireball
+    displayName: 火球术
+    skillIds:
+    - fireball
+    actionHint: 成形后握住火球，向前甩手并松开
+  - entryId: shield
+    displayName: 规印护盾
+    skillIds:
+    - buff.zi
+    actionHint: 双手结规印开盾；火核及身的瞬间开盾可将火核弹回
+  - entryId: breath.burst
+    displayName: 飞炎术
+    skillIds:
+    - breath.burst
+    actionHint: 念「飞炎术」，结律印在掌上蓄起火苗。准心瞄准目标，双手各四指并拢，按图结规印，发射火球。
+  - entryId: breath.stream
+    displayName: 龙火之术
+    skillIds:
+    - breath.stream
+    actionHint: 念「龙火之术」，结律印后印上显出火苗。举到嘴前持续喷火，移动印顶引导火流。

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c75fe9d2a506b04409a70cb3479eabdd, type: 3}
+  m_Name: "\u9636\u6BB5_trial.02"
+  m_EditorClassIdentifier: NarutoVR.Game.Runtime::NarutoVR.SealCombat.Rpg.RpgStageDefinition
+  stageId: trial.02
+  displayName: "\u62A4\u76FE\u4E0E\u95EA\u907F"
+  instructions: "\u53cc\u624b\u5404\u56db\u6307\u5e76\u62e2\uff0c\u7167\u56fe\u7ed3\u89c4\u5370\u5f00\u76fe\uff1b\u53f3\u624b\u5f20\u638c\u77ed\u5212\u95ea\u907f\u3002\u51fb\u7834\u8bad\u7ec3\u9776\u5e76\u5e94\u5bf9\u8bad\u7ec3\u653b\u51fb\u3002"
+  enableHazards: 1
+  rewardCurrency: 40
+  unlockSkillIds: []
