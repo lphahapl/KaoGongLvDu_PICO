@@ -6,6 +6,7 @@
 
 | 要做的事 | 入口 |
 |---|---|
+| **PICO 首章三进构建、回归与真机验收** | [PICO 三进构建与验收指南](guides/PICO_THREEJIN_BUILD_AND_TEST_ZH.md) · [首章三进重制场景](../Assets/Scene/Chapter01_ThreeJinWhitebox.unity) |
 | 试玩《考工律度》正式开场、配置教学与首谜 | [首章场景与接线](guides/CHAPTER01_AWAKENING_ZH.md) |
 | 接通头显 / 安装环境 / 排障 | [Steam Link](guides/STEAM_LINK_DEVELOPMENT_ZH.md) · [Unity/Quest 环境](guides/QUEST_SETUP.md) · [排障](guides/TRACKING_TROUBLESHOOTING_ZH.md) |
 | 开始 RPG 与操作 | [场景、资源和存档](guides/LINEAR_RPG_QUICKSTART_ZH.md) · [战斗/探索移动](guides/ENCOUNTER_LOCOMOTION_ZH.md) · [腕饰与教学卡](guides/WRIST_MENU_INTERACTION_DESIGN_ZH.md) |
@@ -105,7 +106,7 @@
 ## 首章山间校院
 
 - [地编地形美化与风格指南（简明 Word 版）](美术需求/考工律度_地编地形美化与风格简明指南.docx) · [工程参数详解版](guides/TERRAIN_LEVEL_ART_STYLE_GUIDE_ZH.md)：面向地编的「界内稳 / 界外乱」地貌原则、先秦考工色板光照基线、三进水系/坡度/接地红线、`ExteriorTerrain` 与风动植被性能规范及防脚本覆盖流程。
-- [第一章 · 方案 Y 完整室外三进官署白盒说明与 7 视角渲染图](visuals/20261202_ch01_threejin_whitebox/README.md)：按战国秦汉三进官署制重建独立白盒场景 [Chapter01_ThreeJinWhitebox.unity](../Assets/Scene/Chapter01_ThreeJinWhitebox.unity)，沿用第一章外景群山雾效与现有建筑预制体，并划定预留外院 A/B/C。
+- [第一章 · 方案 Y 完整室外三进官署白盒说明与 7 视角渲染图](visuals/20261202_ch01_threejin_whitebox/README.md)：按战国秦汉三进官署制重建独立白盒场景 [Chapter01_ThreeJinWhitebox.unity](../Assets/Scene/Chapter01_ThreeJinWhitebox.unity)，沿用第一章外景群山雾效与现有建筑预制体，并划定预留外院 A/B/C。构建、6 套编辑模式批量检查与真机复测见 [PICO 三进构建与验收指南](guides/PICO_THREEJIN_BUILD_AND_TEST_ZH.md)。
 - [美术资产表与复用审查](美术需求/首章场景美术资产需求与缺口审查.xlsx) 收录首章所需资源、原工程中的对应资产、缺口与模型交付证据。
 - [山间校院场景、实拍与流程验证](visuals/20261119_courtyard_scene/场景验收.md) 提供独立 Unity 场景入口、初稿对照、玩家视角和测试记录。
 - [七区陈设定稿与物件特写](visuals/20261119_courtyard_furnishing_concepts/七区陈设.md) 收录每间房的定稿、陈设用途与选稿对照。[查看七区定稿总图](visuals/20261119_courtyard_furnishing_concepts/七区陈设定稿.jpg)。
